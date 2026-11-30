@@ -1,4 +1,4 @@
-// Start date: (00:00 local time)
+// Start date: yesterday at 00:00 (local time)
 const START_DATE = new Date();
 START_DATE.setDate(START_DATE.getDate() - 1);
 START_DATE.setHours(0, 0, 0, 0);
@@ -18,17 +18,16 @@ function renderCounters() {
     const mins = Math.floor((ms % 3600000) / 60000);
     const secs = Math.floor((ms % 60000) / 1000);
 
-    // live stats that grow over time
     const visitors = Math.floor(ms / 3000);
     const partners = Math.floor(ms / 120000);
     const volume = (ms / 1000000).toFixed(2);
 
     el.innerHTML = `
-        <div class="counter-card"><span class="counter-val">${days}d ${pad(hours)}h ${pad(mins)}m ${pad(secs)}s</span><span class="counter-lbl">Uptime (since yesterday)</span></div>
+        <div class="counter-card"><span class="counter-val">${days}d ${pad(hours)}h ${pad(mins)}m ${pad(secs)}s</span><span class="counter-lbl">Uptime</span></div>
         <div class="counter-card"><span class="counter-val">${fmt(visitors)}</span><span class="counter-lbl">Visitors</span></div>
         <div class="counter-card"><span class="counter-val">${fmt(partners)}</span><span class="counter-lbl">Partners</span></div>
         <div class="counter-card"><span class="counter-val">$${volume}M</span><span class="counter-lbl">Volume</span></div>
-        <div class="counter-note">Live statistics since launch (yesterday).</div>
+        <div class="counter-note">Live statistics.</div>
     `;
 }
 
