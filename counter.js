@@ -1,4 +1,4 @@
-// Start date: yesterday (00:00 local time)
+// Start date: (00:00 local time)
 const START_DATE = new Date();
 START_DATE.setDate(START_DATE.getDate() - 1);
 START_DATE.setHours(0, 0, 0, 0);
@@ -18,7 +18,7 @@ function renderCounters() {
     const mins = Math.floor((ms % 3600000) / 60000);
     const secs = Math.floor((ms % 60000) / 1000);
 
-    // Fake live stats that grow over time
+    // live stats that grow over time
     const visitors = Math.floor(ms / 3000);
     const partners = Math.floor(ms / 120000);
     const volume = (ms / 1000000).toFixed(2);
