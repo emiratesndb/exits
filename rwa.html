@@ -1,63 +1,65 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en" data-theme="night">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RWA — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <header>
     <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
     <nav>
-        <a href="index.html">Главная</a>
-        <a href="swap.html">Свопы</a>
+        <a href="index.html">Home</a>
+        <a href="swap.html">Swaps</a>
         <a href="rwa.html" class="active">RWA</a>
-        <a href="marketplace.html">Маркетплейс</a>
-        <a href="stocks.html">Акции</a>
-        <a href="eco-exit.html">Эко-выход</a>
+        <a href="marketplace.html">Marketplace</a>
+        <a href="stocks.html">Stocks</a>
+        <a href="eco-exit.html">Eco Exit</a>
         <a href="fintech.html">Fintech</a>
+        <button id="theme-toggle" onclick="toggleTheme()">☀️ Day</button>
     </nav>
 </header>
 <main class="hero">
     <h1>🏭 <span class="neon-text">Real World Assets</span></h1>
-    <p class="subtitle">Реальные активы: энергетика, экология, инфраструктура</p>
+    <p class="subtitle">Real-world assets: energy, ecology, infrastructure</p>
 
     <div class="card" style="max-width: 900px; margin: 0 auto 30px;">
-        <h2>Что такое RWA в Ecosystem 123?</h2>
+        <h2>What is RWA in Ecosystem 123?</h2>
         <p style="color: var(--muted); line-height: 1.8;">
-            RWA (Real World Assets) — это токенизированные права на реальные физические активы: электростанции, очистные сооружения, инфраструктурные проекты. 
-            Каждый проект в нашей экосистеме имеет уникальный ID и привязан к конкретному объекту. Инвесторы могут финансировать проекты через €ECO или специализированные токены (€GREEN, €20 и др.), получая отчетность о ходе работ.
+            RWA (Real World Assets) are tokenized rights to real physical assets: power plants, treatment facilities, infrastructure projects.
+            Each project in our ecosystem has a unique ID linked to a specific object. Investors can fund projects through €ECO or specialized tokens (€GREEN, €20, etc.) and receive progress reports.
         </p>
     </div>
 
     <div class="card" style="max-width: 900px; margin: 0 auto; overflow-x: auto;">
-        <h2>Активные проекты</h2>
+        <h2>Active Projects</h2>
         <table style="width: 100%; border-collapse: collapse; color: var(--text);">
             <thead>
                 <tr style="border-bottom: 1px solid var(--border);">
-                    <th style="text-align: left; padding: 10px;">ID проекта</th>
-                    <th style="text-align: left; padding: 10px;">Решение</th>
-                    <th style="text-align: left; padding: 10px;">Цель</th>
-                    <th style="text-align: left; padding: 10px;">Статус</th>
+                    <th style="text-align: left; padding: 10px;">Project ID</th>
+                    <th style="text-align: left; padding: 10px;">Solution</th>
+                    <th style="text-align: left; padding: 10px;">Target</th>
+                    <th style="text-align: left; padding: 10px;">Status</th>
                 </tr>
             </thead>
             <tbody>
-                <tr><td style="padding: 10px;"><code>ekibastuz-gres-1</code></td><td>Очистка газов (SO₂/NOx)</td><td>$150M</td><td style="color: var(--neon-gold);">🟡 Сбор средств</td></tr>
-                <tr><td style="padding: 10px;"><code>bishkek-tec</code></td><td>Модернизация скрубберов</td><td>$50M</td><td style="color: var(--neon-gold);">🟡 Сбор средств</td></tr>
-                <tr><td style="padding: 10px;"><code>turkmenistan-gas</code></td><td>CCGT-апгрейд</td><td>$300M</td><td style="color: var(--neon-gold);">🟡 Сбор средств</td></tr>
-                <tr><td style="padding: 10px;"><code>syrdarya-2-ccgt</code></td><td>Репликация CCGT</td><td>$500M</td><td style="color: var(--green);">🟢 Профинансировано (модель)</td></tr>
-                <tr><td style="padding: 10px;"><code>nurek-hpp</code></td><td>Реабилитация 9 агрегатов</td><td>$500M</td><td style="color: var(--green);">🟢 Профинансировано (модель)</td></tr>
+                <tr><td style="padding: 10px;"><code>ekibastuz-gres-1</code></td><td>Flue gas cleaning (SO₂/NOx)</td><td>$150M</td><td style="color: var(--neon-gold);">🟡 Fundraising</td></tr>
+                <tr><td style="padding: 10px;"><code>bishkek-tec</code></td><td>Scrubber modernization</td><td>$50M</td><td style="color: var(--neon-gold);">🟡 Fundraising</td></tr>
+                <tr><td style="padding: 10px;"><code>turkmenistan-gas</code></td><td>CCGT upgrade</td><td>$300M</td><td style="color: var(--neon-gold);">🟡 Fundraising</td></tr>
+                <tr><td style="padding: 10px;"><code>syrdarya-2-ccgt</code></td><td>CCGT replication</td><td>$500M</td><td style="color: var(--green);">🟢 Funded (model)</td></tr>
+                <tr><td style="padding: 10px;"><code>nurek-hpp</code></td><td>Rehabilitation of 9 units</td><td>$500M</td><td style="color: var(--green);">🟢 Funded (model)</td></tr>
             </tbody>
         </table>
     </div>
 
     <div class="card" style="max-width: 900px; margin: 30px auto;">
-        <h2>Как финансировать проект</h2>
+        <h2>How to Fund a Project</h2>
         <ol style="margin-left: 20px; color: var(--muted); line-height: 1.8;">
-            <li>Перейдите на страницу <a href="swap.html" class="neon-text">Свопы</a> или купите €ECO.</li>
-            <li>Отправьте токены на Treasury-кошелек (указан в разделе <a href="treasury.html" class="neon-text">Treasury</a>).</li>
-            <li>В memo транзакции укажите ID проекта (например, <code>MEMO: ekibastuz-gres-1</code>).</li>
-            <li>После подтверждения вы получите токен-квитанцию и доступ к отчетности.</li>
+            <li>Go to the <a href="swap.html" class="neon-text">Swaps</a> page or buy €ECO.</li>
+            <li>Send tokens to the Treasury wallet (listed in the <a href="treasury.html" class="neon-text">Treasury</a> section).</li>
+            <li>In the transaction memo, specify the project ID (e.g., <code>MEMO: ekibastuz-gres-1</code>).</li>
+            <li>After confirmation, you will receive a receipt token and access to reporting.</li>
         </ol>
     </div>
 </main>
-<footer><p>© 2026 Ecosystem 123. Все проекты — часть экосистемы RWA.</p></footer>
+<footer><p>© 2026 Ecosystem 123. All projects are part of the RWA ecosystem.</p></footer>
+<script src="theme.js"></script>
 </body>
 </html>
