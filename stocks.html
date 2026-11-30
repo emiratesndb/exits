@@ -1,57 +1,59 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en" data-theme="night">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Акции — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
+<title>Stocks — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <header>
     <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
     <nav>
-        <a href="index.html">Главная</a>
-        <a href="swap.html">Свопы</a>
+        <a href="index.html">Home</a>
+        <a href="swap.html">Swaps</a>
         <a href="rwa.html">RWA</a>
-        <a href="marketplace.html">Маркетплейс</a>
-        <a href="stocks.html" class="active">Акции</a>
-        <a href="eco-exit.html">Эко-выход</a>
+        <a href="marketplace.html">Marketplace</a>
+        <a href="stocks.html" class="active">Stocks</a>
+        <a href="eco-exit.html">Eco Exit</a>
         <a href="fintech.html">Fintech</a>
+        <button id="theme-toggle" onclick="toggleTheme()">☀️ Day</button>
     </nav>
 </header>
 <main class="hero">
-    <h1>📈 <span class="neon-text">Торговля акциями</span></h1>
-    <p class="subtitle">Интеграция с традиционными фондовыми рынками</p>
+    <h1>📈 <span class="neon-text">Stock Trading</span></h1>
+    <p class="subtitle">Integration with traditional stock markets</p>
 
     <div class="grid-section" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
         <div class="card">
             <h2>🇺🇸 NYSE / NASDAQ</h2>
-            <p>Торговля акциями США через брокеров-партнеров. Доступ к 8000+ компаний.</p>
+            <p>Trade US stocks through partner brokers. Access to 8,000+ companies.</p>
             <a href="https://www.interactivebrokers.com/" target="_blank" class="btn-neon">Interactive Brokers →</a>
         </div>
         <div class="card">
             <h2>🇪🇺 Euronext</h2>
-            <p>Европейские акции: Париж, Амстердам, Брюссель, Лиссабон.</p>
+            <p>European stocks: Paris, Amsterdam, Brussels, Lisbon.</p>
             <a href="https://www.euronext.com/" target="_blank" class="btn-neon">Euronext →</a>
         </div>
         <div class="card">
             <h2>🇬🇧 LSE</h2>
-            <p>Лондонская фондовая биржа. FTSE 100 и другие индексы.</p>
+            <p>London Stock Exchange. FTSE 100 and other indices.</p>
             <a href="https://www.londonstockexchange.com/" target="_blank" class="btn-neon">LSE →</a>
         </div>
         <div class="card">
             <h2>🇯🇵 TSE</h2>
-            <p>Токийская фондовая биржа. Азиатские рынки.</p>
+            <p>Tokyo Stock Exchange. Asian markets.</p>
             <a href="https://www.jpx.co.jp/english/" target="_blank" class="btn-neon">JPX →</a>
         </div>
         <div class="card">
             <h2>🇭🇰 HKEX</h2>
-            <p>Гонконгская биржа. Доступ к китайским компаниям.</p>
+            <p>Hong Kong Exchange. Access to Chinese companies.</p>
             <a href="https://www.hkex.com.hk/" target="_blank" class="btn-neon">HKEX →</a>
         </div>
         <div class="card">
             <h2>📊 TradingView</h2>
-            <p>Аналитика, графики и идеи для торговли акциями.</p>
+            <p>Analytics, charts, and ideas for stock trading.</p>
             <a href="https://www.tradingview.com/" target="_blank" class="btn-neon">TradingView →</a>
         </div>
     </div>
 </main>
-<footer><p>© 2026 Ecosystem 123. Все ссылки ведут на реальные биржи и брокеров.</p></footer>
+<footer><p>© 2026 Ecosystem 123. All links lead to real exchanges and brokers.</p></footer>
+<script src="theme.js"></script>
 </body>
 </html>
