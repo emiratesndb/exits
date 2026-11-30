@@ -1,57 +1,59 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en" data-theme="night">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Эко-выход — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
+<title>Eco Exit — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <header>
     <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
     <nav>
-        <a href="index.html">Главная</a>
-        <a href="swap.html">Свопы</a>
+        <a href="index.html">Home</a>
+        <a href="swap.html">Swaps</a>
         <a href="rwa.html">RWA</a>
-        <a href="marketplace.html">Маркетплейс</a>
-        <a href="stocks.html">Акции</a>
-        <a href="eco-exit.html" class="active">Эко-выход</a>
+        <a href="marketplace.html">Marketplace</a>
+        <a href="stocks.html">Stocks</a>
+        <a href="eco-exit.html" class="active">Eco Exit</a>
         <a href="fintech.html">Fintech</a>
+        <button id="theme-toggle" onclick="toggleTheme()">☀️ Day</button>
     </nav>
 </header>
 <main class="hero">
-    <h1>🌱 <span class="neon-text">Выход из эко-проблем</span></h1>
-    <p class="subtitle">Решения для экологических кризисов</p>
+    <h1>🌱 <span class="neon-text">Eco Exit</span></h1>
+    <p class="subtitle">Solutions for environmental crises</p>
 
     <div class="grid-section" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
         <div class="card">
-            <h2>🏭 Очистка воздуха</h2>
-            <p>Установка скрубберов и фильтров на промышленных объектах. Проект: <code>ekibastuz-gres-1</code>.</p>
-            <a href="https://www.epa.gov/" target="_blank" class="btn-neon">Стандарты EPA →</a>
+            <h2>🏭 Air Purification</h2>
+            <p>Installation of scrubbers and filters at industrial sites. Project: <code>ekibastuz-gres-1</code>.</p>
+            <a href="https://www.epa.gov/" target="_blank" class="btn-neon">EPA Standards →</a>
         </div>
         <div class="card">
-            <h2>💧 Очистка воды</h2>
-            <p>Модернизация очистных сооружений. Проект: <code>citarum-river</code>.</p>
-            <a href="https://www.unep.org/" target="_blank" class="btn-neon">Программа UNEP →</a>
+            <h2>💧 Water Treatment</h2>
+            <p>Modernization of treatment facilities. Project: <code>citarum-river</code>.</p>
+            <a href="https://www.unep.org/" target="_blank" class="btn-neon">UNEP Program →</a>
         </div>
         <div class="card">
-            <h2>🌳 Восстановление лесов</h2>
-            <p>Посадка деревьев и восстановление экосистем.</p>
-            <a href="https://www.oneTreePlanted.org/" target="_blank" class="btn-neon">One Tree Planted →</a>
+            <h2>🌳 Reforestation</h2>
+            <p>Tree planting and ecosystem restoration.</p>
+            <a href="https://onetreeplanted.org/" target="_blank" class="btn-neon">One Tree Planted →</a>
         </div>
         <div class="card">
-            <h2>♻️ Переработка отходов</h2>
-            <p>Внедрение циклической экономики.</p>
+            <h2>♻️ Waste Recycling</h2>
+            <p>Implementation of circular economy.</p>
             <a href="https://ellenmacarthurfoundation.org/" target="_blank" class="btn-neon">Ellen MacArthur →</a>
         </div>
         <div class="card">
-            <h2>☀️ Солнечная энергия</h2>
-            <p>Переход на возобновляемые источники.</p>
+            <h2>☀️ Solar Energy</h2>
+            <p>Transition to renewable sources.</p>
             <a href="https://www.irena.org/" target="_blank" class="btn-neon">IRENA →</a>
         </div>
         <div class="card">
-            <h2>🌊 Океанические проекты</h2>
-            <p>Очистка океанов от пластика.</p>
+            <h2>🌊 Ocean Projects</h2>
+            <p>Cleaning oceans from plastic.</p>
             <a href="https://theoceancleanup.com/" target="_blank" class="btn-neon">The Ocean Cleanup →</a>
         </div>
     </div>
 </main>
-<footer><p>© 2026 Ecosystem 123. Все ссылки ведут на реальные экологические организации.</p></footer>
+<footer><p>© 2026 Ecosystem 123. All links lead to real environmental organizations.</p></footer>
+<script src="theme.js"></script>
 </body>
 </html>
